@@ -1,6 +1,6 @@
 # Cadastro de alunos — JSON, REST e Protobuf
 
-Alunos: Filipe Andrade Martins
+Alunos: Filipe Andrade Martins e Lucas Jesus
 
 Atividade prática em Java 17, Spring Boot, Jackson e Protocol Buffers. O cadastro usa memória: os dados são perdidos ao encerrar a aplicação. O ID é gerado pelo servidor.
 
